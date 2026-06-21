@@ -1,0 +1,28 @@
+source_id;zone_station;periode;parametre;valeur;unite;type_valeur;note;reference;doi_ou_statut
+scheren2004;Lagune Ebrie (globale);~2000;charge_N_totale;33000;t/an;estimation;45% urbain, 42% ruissellement, 13% atmospherique;Scheren et al. 2004 J. Marine Systems;10.1016/j.jmarsys.2003.08.002
+scheren2004;Lagune Ebrie (globale);~2000;charge_P_totale;2500;t/an;estimation;39% urbain, 48% ruissellement, 13% atmospherique;Scheren et al. 2004;10.1016/j.jmarsys.2003.08.002
+scheren2004;Abidjan (effluents);~2000;part_DBO_domestique;66;%;estimation;~2/3 des charges DBO d'origine domestique;Scheren et al. 2004;10.1016/j.jmarsys.2003.08.002
+scheren2004;Abidjan (effluents);~2000;part_NP_domestique;95;%;estimation;~95% des charges N et P d'origine domestique;Scheren et al. 2004;10.1016/j.jmarsys.2003.08.002
+scheren2004;Lagune Ebrie;1980-2050;facteur_augmentation_nutriments;5;x;scenario;scenario sans mesures de reduction;Scheren et al. 2004;10.1016/j.jmarsys.2003.08.002
+kpannieu2022;Baie de Bietry (surface);donnees RNO/CIAPOL;temperature;28.6-29.0;degC;intervalle;eaux de surface;Kpannieu et al. 2022 (SCIRP);10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry (fond);donnees RNO/CIAPOL;temperature;26.6-27.1;degC;intervalle;eaux de fond;Kpannieu et al. 2022;10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry (surface);donnees RNO/CIAPOL;pH;7.8-8.1;-;intervalle;eaux de surface;Kpannieu et al. 2022;10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry (fond);donnees RNO/CIAPOL;pH;7.6-7.8;-;intervalle;eaux de fond;Kpannieu et al. 2022;10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry (fond);donnees RNO/CIAPOL;salinite;22.5-27.5;permil;intervalle;salinite elevee au fond;Kpannieu et al. 2022;10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry (surface);donnees RNO/CIAPOL;saturation_O2;100.94-114.72;%;intervalle;sursaturation de surface;Kpannieu et al. 2022;10.4236/msce.2022.105006
+kpannieu2022;Baie de Bietry;donnees RNO/CIAPOL;etat_trophique;eutrophe;classe;qualitatif;mesotrophe (OCDE 1982) / eutrophe (Carlson 1977);Kpannieu et al. 2022;10.4236/msce.2022.105006
+yaoKS2025;Ebrie secteur IV;2014-2015;temperature;28.84;degC;moyenne±0.88;zone ouest;Yao Koffi Simplice et al. 2025 (Asian J Chem Sci);DOI_non_confirme
+yaoKS2025;Ebrie secteur V;2014-2015;temperature;28.91;degC;moyenne±0.50;zone ouest;Yao Koffi Simplice et al. 2025;DOI_non_confirme
+yaoKS2025;Ebrie secteur IV;2014-2015;oxygene_dissous;5.75;mg/L;moyenne±1.28;zone ouest;Yao Koffi Simplice et al. 2025;DOI_non_confirme
+yaoKS2025;Ebrie secteur V;2014-2015;oxygene_dissous;6.19;mg/L;moyenne±1.47;zone ouest;Yao Koffi Simplice et al. 2025;DOI_non_confirme
+yaoKS2025;Ebrie secteur IV;2014-2015;MES;16.22;mg/L;moyenne;eaux plus turbides;Yao Koffi Simplice et al. 2025;DOI_non_confirme
+agbo2021;Lagune pres de Cocody;2021;Fe;0.731;mg/L;moyenne;metal;Agbo et al. 2021 (SCIRP);10.4236/wjnst.2021.112008
+agbo2021;Lagune pres de Cocody;2021;Mn;0.345;mg/L;moyenne;> seuil OMS 0.05;Agbo et al. 2021;10.4236/wjnst.2021.112008
+agbo2021;Lagune pres de Cocody;2021;Cr;0.070;mg/L;moyenne;metal;Agbo et al. 2021;10.4236/wjnst.2021.112008
+agbo2021;Lagune pres de Cocody;2021;Cu;0.014;mg/L;moyenne;metal;Agbo et al. 2021;10.4236/wjnst.2021.112008
+akilinon2023;Zone estuarienne Ebrie;2014-2015;n_echantillons;27;n;effectif;modele regression transparence;Akilinon Gansso et al. 2023 (SciencePG);10.11648/j.ijepp.20231103.12
+akilinon2023;Zone estuarienne Ebrie;2014-2015;modele_R2;0.9308;-;performance;regression lineaire multiple;Akilinon Gansso et al. 2023;10.11648/j.ijepp.20231103.12
+akilinon2023;Zone estuarienne Ebrie;2014-2015;modele_RMSE;0.1311;-;performance;< 0.3;Akilinon Gansso et al. 2023;10.11648/j.ijepp.20231103.12
+akilinon2023;Zone estuarienne Ebrie;2014-2015;modele_Q2cv;0.9256;-;performance;validation croisee;Akilinon Gansso et al. 2023;10.11648/j.ijepp.20231103.12
+coulibaly2018;Baies de l'Ebrie;juin+dec 2014-2015;WQI_global;mauvaise;classe;qualitatif;qualite globalement mediocre (usages multiples);Coulibaly Naga et al. 2018 (Hydrology);10.3390/hydrology5030032
+mel2025;Ebrie (13 sites);2020-2022;classes_typologie;4;n;ACP;4 classes selon intensite pollution;Mel et al. 2025 (IJBCS);10.4314/ijbcs.v19i2.33

@@ -1,0 +1,10 @@
+parametre;symbole;valeur_typique;unite;source;note
+desoxygenation;k_d (k1);0.1-0.5;1/j;Chapra 2008/2021;souvent 0.2-0.3 ; a caler
+reaeration;k_a (k2);0.1->1;1/j;Chapra 2008/2021;tres variable selon hydrodynamique ; formule O'Connor-Dobbins
+elimination_DBO;k_r;variable;1/j;Pazmino 2018;caler par GLUE/Monte-Carlo
+correction_temperature_kd;theta_kd;1.047;-;Chapra 2008;k(T)=k20*theta^(T-20)
+correction_temperature_ka;theta_ka;1.024;-;Chapra 2008;k(T)=k20*theta^(T-20)
+demande_benthique_O2;SOD;variable;g/m2/j;litterature;a estimer si pertinent ; theta~1.06-1.08
+saturation_O2;O_sat;f(T,S);mg/L;APHA/Benson-Krause;diminue avec T et salinite
+nitrification;k_n;0.1-0.5;1/j;Chapra 2008;NBOD ; optionnel
+vitesse_ecoulement;u;a determiner;m/s;hydrodynamique;Delft3D Ebrie (preprint) si volet hydrodynamique

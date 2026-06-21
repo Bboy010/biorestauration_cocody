@@ -1,0 +1,27 @@
+categorie;parametre;classe_ou_usage;valeur;unite;source;note
+trophie_OCDE;phosphore_total;oligotrophe;<10;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;phosphore_total;mesotrophe;10-35;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;phosphore_total;eutrophe;35-100;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;phosphore_total;hypertrophe;>100;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;chlorophylle_a;oligotrophe;<2.5;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;chlorophylle_a;mesotrophe;2.5-8;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;chlorophylle_a;eutrophe;8-25;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;chlorophylle_a;hypertrophe;>25;ug/L;OCDE 1982;moyenne annuelle
+trophie_OCDE;transparence_Secchi;oligotrophe;>6;m;OCDE 1982;moyenne annuelle
+trophie_OCDE;transparence_Secchi;mesotrophe;3-6;m;OCDE 1982;moyenne annuelle
+trophie_OCDE;transparence_Secchi;eutrophe;1.5-3;m;OCDE 1982;moyenne annuelle
+trophie_OCDE;transparence_Secchi;hypertrophe;<1.5;m;OCDE 1982;moyenne annuelle
+trophie_Carlson;TSI;oligotrophe;<40;indice;Carlson 1977;TSI(SD)=60-14.41*ln(SD)
+trophie_Carlson;TSI;mesotrophe;40-50;indice;Carlson 1977;TSI(Chl)=9.81*ln(Chl)+30.6
+trophie_Carlson;TSI;eutrophe;50-70;indice;Carlson 1977;TSI(TP)=14.42*ln(TP)+4.15
+trophie_Carlson;TSI;hypereutrophe;>70;indice;Carlson 1977;SD en m, Chl et TP en ug/L
+qualite_vie_aquatique;oxygene_dissous;seuil_vie_aquatique;>5;mg/L;valeur guide usuelle;a confirmer (Rodier 2009 / norme locale)
+qualite_vie_aquatique;oxygene_dissous;hypoxie;<2;mg/L;litterature;seuil d'hypoxie
+qualite_generale;pH;eaux de surface;6.5-8.5;-;valeur guide usuelle;a confirmer (OMS/Rodier)
+qualite_OMS;nitrate_NO3;eau de boisson;50;mg/L;OMS;valeur guide sante
+qualite_OMS;manganese_Mn;eau de boisson;0.05-0.08;mg/L;OMS/Agbo2021;Agbo a utilise 0.05 ; verifier edition OMS en vigueur
+qualite_a_confirmer;ammonium_NH4;eaux de surface;NA;mg/L;Rodier 2009 / Chapman;a renseigner depuis la source
+qualite_a_confirmer;nitrite_NO2;eaux de surface;NA;mg/L;Rodier 2009 / Chapman;a renseigner depuis la source
+qualite_a_confirmer;phosphate_PO4;eaux de surface;NA;mg/L;Rodier 2009 / Chapman;a renseigner depuis la source
+qualite_a_confirmer;DBO5;eaux de surface;NA;mg/L;norme locale / Rodier;a renseigner depuis la source
+qualite_a_confirmer;coliformes_fecaux;baignade;NA;UFC/100mL;OMS/directive baignade;a renseigner depuis la source

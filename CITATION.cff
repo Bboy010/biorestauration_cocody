@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "ASM2d/A2O Bioremediation Model — Cocody Bay, Ebrie Lagoon"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-06-21"
+authors:
+  - family-names: "SANGARE"
+    given-names: "[Prenom a completer]"
+    affiliation: "Universite Nangui Abrogoua, Abidjan, Cote d'Ivoire"
+    email: "learnerworld22@gmail.com"
+abstract: >
+  Python implementation of the Activated Sludge Model No. 2d (ASM2d, IWA)
+  in an A2O (anaerobic-anoxic-aerobic) configuration, applied to the
+  bioremediation of Cocody Bay waters (Ebrie Lagoon, Abidjan).
+  Includes 6 bioremediation scenarios, global sensitivity analysis
+  (Morris + Monte-Carlo Latin Hypercube) and regulatory compliance checks
+  against Ivorian discharge standards (Decree 2012-1125).
+keywords:
+  - ASM2d
+  - A2O process
+  - bioremediation
+  - water quality model
+  - Cocody Bay
+  - Ebrie Lagoon
+  - phytoremediation
+  - bioaugmentation
+  - sensitivity analysis
+  - Python
+references:
+  - type: article
+    title: "Activated Sludge Models ASM1, ASM2, ASM2d and ASM3"
+    authors:
+      - family-names: "Henze"
+        given-names: "M."
+      - family-names: "Gujer"
+        given-names: "W."
+      - family-names: "Mino"
+        given-names: "T."
+      - family-names: "van Loosdrecht"
+        given-names: "M. C. M."
+    year: 2000
+    publisher:
+      name: "IWA Publishing"
+    doi: "10.2166/9781780402000"
