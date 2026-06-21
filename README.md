@@ -129,10 +129,10 @@ Phosphorus uncertainty is irreducible without local PAO measurements.
 
 If you use this model, please cite:
 
-> SANGARE [Prénom] (2026). *Développement d'un modèle de biorestauration des eaux
+> SANGARE A., OUATTARA K. N. et Hongo K. A. (2026). *Développement d'un modèle de biorestauration des eaux
 > de la baie de Cocody (lagune Ébrié, Abidjan)*. Mémoire de Master en Hydrobiologie /
 > Génie de l'eau, Université Nangui Abrogoua, Abidjan, Côte d'Ivoire.
-> Code disponible : https://github.com/VOTRE_NOM_GITHUB/biorestauration_cocody
+> Code disponible : https://github.com/Bboy010/biorestauration_cocody
 
 Also cite the underlying model:
 
