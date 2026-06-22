@@ -2,7 +2,7 @@
 
 **ASM2d/A²O mechanistic bioremediation model — Cocody Bay, Ébrié Lagoon (Abidjan)**
 
-![Tests](https://github.com/VOTRE_NOM_GITHUB/biorestauration_cocody/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Bboy010/biorestauration_cocody/actions/workflows/tests.yml/badge.svg)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
